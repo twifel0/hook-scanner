@@ -9,7 +9,7 @@ void print_banner() {
                  " | '_ \\ / _ \\ / _ \\| |/ /____/ __|/ __/ _` | '_ \\| '_ \\ / _ \\ '__|\n"
                  " | | | | (_) | (_) |   <_____|__ \\ (__ (_| | | | | | | |  __/ |   \n"
                  " |_| |_|\\___/ \\___/|_|\\_\    |___/\\___\\__,_|_| |_|_| |_|\\___|_|   \n"
-                 " [0xf-0] windows api hook scanner & memory restorer\n\n";
+                 " [twifel0] windows api hook scanner & memory restorer\n\n";
 }
 
 void print_help() {
